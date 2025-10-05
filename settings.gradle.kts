@@ -18,15 +18,9 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven("https://storage.googleapis.com/download.flutter.io")
-    }
-}
-include(":app")
-
-dependencyResolutionManagement {
-    repositories {
-        maven(url = "https://storage.googleapis.com/download.flutter.io")
         maven(url = "C:\\Flutter\\tesst_flutter_module\\build\\host\\outputs\\repo")
     }
 }
+include(":app")
 rootProject.name = "SampleNativeAndroid"
 
